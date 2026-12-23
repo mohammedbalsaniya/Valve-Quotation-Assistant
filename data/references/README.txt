@@ -1,0 +1,1 @@
+Demonstration reference metadata only. No technical reference content is asserted as engineering evidence. Add a PDF or structured JSON record to make text searchable. Matches remain suggestions requiring engineer review.

@@ -1,0 +1,9 @@
+streamlit>=1.35,<2
+PyMuPDF>=1.24,<2
+pdfplumber>=0.11,<1
+pandas>=2.0,<3
+openpyxl>=3.1,<4
+rapidfuzz>=3.0,<4
+python-dotenv>=1.0,<2
+reportlab>=4.0,<5
+pytest>=8.0,<9

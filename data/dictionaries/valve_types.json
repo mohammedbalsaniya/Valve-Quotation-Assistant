@@ -1,0 +1,30 @@
+{
+  "ball_valve": {
+    "canonical": "Ball Valve",
+    "aliases": ["BV", "BALL VALVE", "BALL VALVES"]
+  },
+  "butterfly_valve": {
+    "canonical": "Butterfly Valve",
+    "aliases": ["BFV", "BUTTERFLY VALVE", "BUTTERFLY VALVES"]
+  },
+  "double_block_bleed_valve": {
+    "canonical": "Double Block & Bleed Valve",
+    "aliases": ["DBB", "DOUBLE BLOCK AND BLEED", "DOUBLE BLOCK & BLEED VALVE"]
+  },
+  "gate_valve": {
+    "canonical": "Gate Valve",
+    "aliases": ["GV", "GATE VALVE", "GATE VALVES"]
+  },
+  "globe_valve": {
+    "canonical": "Globe Valve",
+    "aliases": ["GLV", "GLOBE VALVE", "GLOBE VALVES"]
+  },
+  "check_valve": {
+    "canonical": "Check Valve",
+    "aliases": ["CV", "CHECK VALVE", "CHECK VALVES"]
+  },
+  "monoflange_valve": {
+    "canonical": "Monoflange Valve",
+    "aliases": ["MFV", "MONOFLANGE", "MONOFLANGE VALVE"]
+  }
+}

@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/database/*.db
+data/database/local_company_references/
+/data sheet */
+.venv/
